@@ -17,7 +17,8 @@ Feel free to change the user, password, and port. If you do so, make sure to cha
 Now, you'll have to modify your `.bat` or `.sh` file to connect to the wallet, and give it the receive wallet address for any mined blocks. You can do so as follows:
 
 ```
-ccminer -a x16r -o http://127.0.0.1:3333 -u user -p password --coinbase-addr=[wallet address] -i 19
+ccminer -a x16r -o http://127.0.0.1:3333 -u user \
+  -p password --coinbase-addr=[wallet address] -i 19
 ```
 
 Start the bat file, and check that Nevermore is receiving work. Unlike pool mining, you won't get any shares, but when you mine a block, it will show up as a "share" (`...yes!`), and you'll receive immediately the mining reward in the wallet address you provided. Mined blocks will take 100 blocks to confirm and be spendable.
