@@ -14,7 +14,7 @@ ZEC: t1KBh9iAvBXDNVUgaNvuMKLTgbhtnyqJHgT
 For the latest releases see: https://github.com/brian112358/nevermore-miner/releases/
 or just:
 
-`wget -c "https://github.com/brian112358/nevermore-miner/releases/download/v0.1-alpha/nevermore-v0.2-linux.zip"`
+`wget -c "https://github.com/brian112358/nevermore-miner/releases/download/v0.1-alpha/nevermore-v0.2-linux-cuda9.zip"`
 
 Rough Install DOC listed for the ccminer branch this is based off is is found here: https://github.com/tpruvot/ccminer/blob/linux/INSTALL
 
