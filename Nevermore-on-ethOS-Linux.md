@@ -28,7 +28,7 @@ So we now do:
 
 And out of those `nvidia-cuda-dev` is most likely the only true requirement, but we haven't got that narrowed down for sure at this point, so we are just rolling with all of it....
 
-Now you can just unzip the `nevermore-v0.1-alpha-linux-cuda9.zip` and go into the directory with `cd nevermore-linux` that it extracts to and test by running `./ccminer`
+Now you can just unzip the `nevermore-v0.2.2-linux-cuda9.zip` and go into the directory with `cd nevermore-linux` that it extracts to and test by running `./ccminer`
 
 
 Then you can just:
